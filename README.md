@@ -1,18 +1,8 @@
 slivka-bio
 ==========
 
-
-|| |version| |anaconda| |zenodo|
-
-.. |version| image:: https://img.shields.io/badge/version-0.8.5b9-informational
-
-.. |anaconda| image:: https://anaconda.org/bartongroup/slivka-bio/badges/version.svg
-   :target: https://anaconda.org/bartongroup/slivka-bio
-
-.. |zenodo| image:: https://zenodo.org/badge/DOI/10.5281/zenodo.24371046.svg
-  :target: https://doi.org/10.5281/zenodo.24371046
-
-[![bioRxiv](https://shields.io)](https://doi.org/10.64898/2026.05.23.727389)
+[![bioRxiv](https://img.shields.io/badge/BioRxiv-Preprint)](https://doi.org/10.64898/2026.05.23.727389)
+![version](https://img.shields.io/badge/version-0.8.5b9-informational) [![Anaconda](https://anaconda.org/bartongroup/slivka-bio/badges/version.svg)](https://anaconda.org/bartongroup/slivka-bio) [![zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.24371046.svg)](https://doi.org/10.5281/zenodo.24371046)
 
 
 
