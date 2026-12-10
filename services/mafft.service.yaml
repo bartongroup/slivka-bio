@@ -1,5 +1,5 @@
 ---
-slivka-version: 0.8.3
+slivka-version: 0.8.5b9
 name: MAFFT
 description: MAFFT is a multiple sequence alignment program for
   unix-like operating systems.  It offers a range of multiple 

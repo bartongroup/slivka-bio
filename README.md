@@ -1,6 +1,21 @@
 slivka-bio
 ==========
 
+
+|| |version| |anaconda| |zenodo|
+
+.. |version| image:: https://img.shields.io/badge/version-0.8.5b9-informational
+
+.. |anaconda| image:: https://anaconda.org/bartongroup/slivka-bio/badges/version.svg
+   :target: https://anaconda.org/bartongroup/slivka-bio
+
+.. |zenodo| image:: https://zenodo.org/badge/DOI/10.5281/zenodo.24371046.svg
+  :target: https://doi.org/10.5281/zenodo.24371046
+
+[![bioRxiv](https://shields.io)](https://doi.org/10.64898/2026.05.23.727389)
+
+
+
 Slivka-bio is a pre-configured instance of a slivka project
 targeted for bioinformatics. It contains configurations for tools such
 as Clustal Omega, ClustalW2, Muscle, Mafft and more.
@@ -29,15 +44,15 @@ To download slivka-bio, you have three options:
 
 1. **Download the zip file**: you can directly download end extract the
 project as a zip from the following link: 
-[slivka-bio v0.8.3](https://github.com/bartongroup/slivka-bio/archive/refs/heads/v0.8.3.zip).
+[slivka-bio v0.8.5b9](https://github.com/bartongroup/slivka-bio/archive/refs/heads/v0.8.5b9.zip).
 2. **Clone the git repository**:
 ```sh
-git clone --branch v0.8.3 --single-branch https://github.com/bartongroup/slivka-bio.git
+git clone --branch v0.8.5b9 --single-branch https://github.com/bartongroup/slivka-bio.git
 ```
 3. **Install with conda**: slivka-bio and all its dependencies can be installed
 automatically by conda package manager
 ```sh
-conda install -c slivka -c bartongroup -c bioconda -c conda-forge slivka-bio=0.8.3
+conda install -c slivka -c bartongroup -c bioconda -c conda-forge slivka-bio=0.8.5b9
 ```
 
 This will download the *v0.8.3* version of slivka-bio into a directory
@@ -89,7 +104,7 @@ use python version 3.10 which should be compatible with all
 bioinformatic tools used by slivka.
 
 ```sh
-conda install python=3.10 slivka::slivka=0.8.3
+conda install python=3.10 slivka::slivka=0.8.5b9
 ```
 
 Alternatively, if you like living on the edge, you can install the

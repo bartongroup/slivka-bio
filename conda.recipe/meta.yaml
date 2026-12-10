@@ -1,6 +1,6 @@
 package:
   name: slivka-bio
-  version: 0.8.3b1
+  version: 0.8.5b9
 
 source:
   git_url: ../
