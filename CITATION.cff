@@ -2,7 +2,7 @@
 # Visit https://bit.ly/cffinit to generate yours today!
 
 cff-version: 1.2.0
-title: 'Slivka-bio - a slivka based RESTful service stack providing a suite of bioinformatics services'
+title: Slivka-bio - a slivka based suite of bioinformatics services
 message: >-
   If you use this software, please cite it using the
   metadata from this file.
@@ -19,15 +19,15 @@ authors:
     family-names: Procter
     orcid: 'https://orcid.org/0000-0002-7865-7382'
 identifiers:
-  - type: doi
-    value: 10.5281/zenodo.15304022
-    description: Concept DOI for slivka-bio 
- -  type: doi
-    value: 10.5281/zenodo.24371045
-    description: Concept DOI for Slivka
-  - type: doi
-    value: 10.64898/2026.05.23.727389
-    description: The slivka and slivka-bio preprint
+- type: doi
+  value: '10.5281/zenodo.15304022'
+  description: 'Concept DOI for slivka-bio' 
+- type: doi
+  value: '10.5281/zenodo.24371045'
+  description: 'Concept DOI for Slivka'
+- type: doi
+  value: '10.64898/2026.05.23.727389'
+  description: 'The slivka and slivka-bio preprint'
 repository-code: 'https://github.com/bartongroup/slivka'
 url: 'https://www.compbio.dundee.ac.uk/slivka'
 abstract: >-
