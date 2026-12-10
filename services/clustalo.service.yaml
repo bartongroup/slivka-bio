@@ -1,5 +1,5 @@
 ---
-slivka-version: 0.8.3
+slivka-version: 0.8.5b9
 name: ClustalO
 description: Clustal Omega is the latest addition to the Clustal family.
   It offers a significant increase in scalability over previous versions,

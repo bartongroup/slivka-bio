@@ -1,5 +1,5 @@
 ---
-slivka-version: 0.8.3
+slivka-version: 0.8.5b9
 name: TCoffee
 description: T-Coffee (Tree-based Consistency Objective Function for 
   Alignment Evaluation) is a multiple sequence alignment software 
@@ -39,7 +39,8 @@ parameters:
     required: false
     choices:
       quickaln: quickaln
-    default: quickaln
+      none: 
+    default: none
 
   distance-matrix-mode:
     name: Distance matrix computation method

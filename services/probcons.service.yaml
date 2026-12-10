@@ -1,5 +1,5 @@
 ---
-slivka-version: 0.8.3
+slivka-version: 0.8.5b9
 name: ProbCons
 description: Probabilistic Consistency-based Multiple Alignment of 
   Amino Acid Sequences.  PROBCONS is an efficient protein multiple

@@ -1,5 +1,5 @@
 ---
-slivka-version: 0.8.3
+slivka-version: 0.8.5b9
 name: MSAProbs
 description: MSAProbs is a well-established state-of-the-art multiple
   sequence alignment algorithm for protein sequences. The design
